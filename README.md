@@ -4,6 +4,8 @@
 
 **Find better material formulations in fewer experiments.**
 
+> 🏆 **Gold Award, Sogang University Capstone Design Competition** (서강대학교 캡스톤디자인 경진대회 금상). This code won the award together with [dcv-vision](https://github.com/mthogeon0731/dcv-vision).
+
 A Bayesian optimization library for lab-scale formulation problems, built by an undergraduate who couldn't afford dozens of trial runs.
 
 When you're optimizing a composite formulation, a grid search means dozens of samples. Each one costs material, equipment time, and money. This library looks at the results you already have and tells you which formulation to run next.
